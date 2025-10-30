@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seals – My Project</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #d0f0fd;
+            color: #013440;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #0288d1;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+        section {
+            padding: 20px 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #0288d1;
+            margin-top: 30px;
+        }
+        .card {
+            background-color: #b3e5fc;
+            margin: 20px 0;
+            padding: 15px 20px;
+            border-radius: 10px;
+            box-shadow: 1px 2px 5px rgba(0,0,0,0.2);
+        }
+        ul {
+            margin-left: 20px;
+        }
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Seals – Fascinating Marine Animals</h1>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>About Seals</h2>
+        <p>Seals are playful and strong marine animals that live along coasts and in icy waters. They can move in water with amazing speed and can rest comfortably on land. Their adaptability makes them one of the most interesting creatures in the ocean.</p>
+    </div>
+
+    <div class="card">
+        <h2>Types of Seals</h2>
+        <ul>
+            <li><strong>True Seals:</strong> No visible ears, flippers short, mostly crawl on land. Example: Harbor Seal.</li>
+            <li><strong>Eared Seals:</strong> Small ear flaps, strong flippers, can "walk" on land. Example: Sea Lion.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Physical Traits</h2>
+        <ul>
+            <li>Streamlined bodies for swimming</li>
+            <li>Thick layer of fat (blubber) to stay warm</li>
+            <li>Whiskers to feel movements in water</li>
+            <li>Big eyes to see in the dark underwater</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Behavior</h2>
+        <p>Seals love to socialize. They gather in groups, rest together, and communicate with barks and noises. They are excellent divers and can hunt fish and squid skillfully. Some seals even sleep underwater while holding their breath!</p>
+    </div>
+
+    <div class="card">
+        <h2>Fun Facts</h2>
+        <ul>
+            <li>Some seals can hold their breath for over 30 minutes.</li>
+            <li>Leopard seals sometimes hunt penguins.</li>
+            <li>Crabeater seals use their teeth like a strainer to eat tiny krill.</li>
+            <li>Weddell seals make sounds underwater, almost like singing.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Life Cycle</h2>
+        <ul>
+            <li>Pups are born on beaches or ice and are called whelps.</li>
+            <li>Mothers feed them rich milk to grow fast.</li>
+            <li>Young seals learn swimming and hunting skills.</li>
+            <li>Adults mate and raise their own pups.</li>
+            <li>Most seals live 20–30 years.</li>
+        </ul>
+    </div>
+
+</section>
+
+</body>
+</html>
